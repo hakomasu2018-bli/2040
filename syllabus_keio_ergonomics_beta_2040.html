@@ -1,0 +1,427 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>慶應義塾大学 講義シラバス：人間工学β</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "ヒラギノ角ゴ ProN W3", sans-serif;
+            line-height: 1.5;
+            color: #333333;
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #ffffff;
+        }
+        
+        .keio-header {
+            background-color: #002e6e;
+            color: #ffffff;
+            padding: 10px 15px;
+            font-weight: bold;
+            font-size: 14px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            border-radius: 2px;
+        }
+        .keio-header .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .keio-header .logo-mark {
+            background-color: #d9001b;
+            color: #ffffff;
+            padding: 2px 6px;
+            font-size: 11px;
+            border-radius: 2px;
+        }
+        .keio-header .nav-links {
+            font-size: 12px;
+            display: flex;
+            gap: 15px;
+        }
+        
+        .close-btn-container {
+            text-align: right;
+            margin-bottom: 15px;
+        }
+        .close-btn {
+            border: 1px solid #b3cbdc;
+            background-color: #f4f8fb;
+            color: #004098;
+            padding: 4px 14px;
+            font-size: 12px;
+            border-radius: 3px;
+            cursor: pointer;
+        }
+
+        .title-container {
+            border-bottom: 1px solid #dddddd;
+            padding-bottom: 12px;
+            margin-bottom: 20px;
+        }
+        h1.course-title {
+            font-size: 24px;
+            color: #111111;
+            margin: 0 0 10px 0;
+            font-weight: bold;
+        }
+
+        .info-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 25px;
+        }
+        .info-table th, .info-table td {
+            border-bottom: 1px solid #e0e0e0;
+            padding: 7px 10px;
+            font-size: 13px;
+            vertical-align: top;
+            text-align: left;
+        }
+        .info-table th {
+            width: 22%;
+            background-color: #ffffff;
+            color: #444444;
+            font-weight: normal;
+        }
+        .info-table td {
+            width: 78%;
+            color: #111111;
+        }
+
+        .section-title {
+            background-color: #f2f2f2;
+            border-left: 4px solid #f1a600;
+            font-size: 15px;
+            font-weight: bold;
+            color: #222222;
+            padding: 6px 12px;
+            margin-top: 30px;
+            margin-bottom: 12px;
+        }
+
+        .content-block {
+            font-size: 13.5px;
+            margin-bottom: 15px;
+            text-align: justify;
+            word-wrap: break-word;
+            padding-left: 4px;
+        }
+        .content-block p {
+            margin: 0 0 10px 0;
+        }
+        
+        .sub-block-title {
+            font-size: 13.5px;
+            font-weight: bold;
+            margin-top: 15px;
+            margin-bottom: 6px;
+            color: #111111;
+        }
+
+        ul, ol {
+            margin: 0 0 12px 0;
+            padding-left: 20px;
+            font-size: 13.5px;
+        }
+        li {
+            margin-bottom: 4px;
+        }
+
+        .sub-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0 15px 0;
+            font-size: 13px;
+        }
+        .sub-table th, .sub-table td {
+            border: 1px solid #cccccc;
+            padding: 6px 10px;
+            text-align: left;
+            vertical-align: top;
+        }
+        .sub-table th {
+            background-color: #f9f9f9;
+            font-weight: bold;
+            color: #333333;
+        }
+        .sub-table .text-right {
+            text-align: right;
+        }
+
+        .plan-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 5px;
+            font-size: 13px;
+        }
+        .plan-table th, .plan-table td {
+            border-bottom: 1px solid #e0e0e0;
+            padding: 8px 10px;
+            text-align: left;
+            vertical-align: top;
+        }
+        .plan-table th {
+            font-weight: bold;
+            border-bottom: 2px solid #999999;
+            color: #333333;
+        }
+        .plan-table tr:nth-child(even) {
+            background-color: #fcfcfc;
+        }
+        .plan-col-num { width: 10%; font-weight: bold; color: #002e6e; }
+        .plan-col-title { width: 35%; font-weight: bold; }
+        .plan-col-content { width: 55%; }
+
+        @page {
+            size: A4;
+            margin: 15mm 12mm;
+            @bottom-right {
+                content: counter(page);
+                font-size: 8.5pt;
+                color: #888888;
+            }
+        }
+        .page-break {
+            page-break-before: always;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="keio-header">
+        <div class="logo-area">
+            <span class="logo-mark">慶應義塾</span>
+            <span>慶應義塾大学 シラバス・時間割</span>
+        </div>
+        <div class="nav-links">
+            <span>English</span>
+            <span>印刷</span>
+            <span>ログアウト</span>
+        </div>
+    </div>
+
+    <div class="close-btn-container">
+        <button class="close-btn">閉じる</button>
+    </div>
+
+    <div class="title-container">
+        <h1 class="course-title">人間工学β</h1>
+    </div>
+
+    <table class="info-table">
+        <tr>
+            <th>サブタイトル</th>
+            <td>未来社会の人間工学――バーチャル・フィールドワークによる身体・感覚・AI・Well-beingの設計</td>
+        </tr>
+        <tr>
+            <th>担当者名</th>
+            <td>中西 美和</td>
+        </tr>
+        <tr>
+            <th>単位</th>
+            <td>2</td>
+        </tr>
+        <tr>
+            <th>年度・学期</th>
+            <td>2040 春</td>
+        </tr>
+        <tr>
+            <th>曜日時限</th>
+            <td>火2</td>
+        </tr>
+        <tr>
+            <th>キャンパス</th>
+            <td>矢上</td>
+        </tr>
+        <tr>
+            <th>教室</th>
+            <td>14-201</td>
+        </tr>
+        <tr>
+            <th>授業実施形態</th>
+            <td>対面・オンライン・バーチャル空間を組み合わせたハイブリッド授業</td>
+        </tr>
+        <tr>
+            <th>設置学部・研究科</th>
+            <td>理工学部</td>
+        </tr>
+        <tr>
+            <th>設置学科・専攻</th>
+            <td>管理工学科</td>
+        </tr>
+        <tr>
+            <th>学年</th>
+            <td>3・4年生</td>
+        </tr>
+        <tr>
+            <th>分野</th>
+            <td>専門教育科目学科専門科目選択（分野４）</td>
+        </tr>
+        <tr>
+            <th>評定タイプ</th>
+            <td>S A B C D</td>
+        </tr>
+    </table>
+
+    <div class="section-title">授業科目の内容・目的・方法・到達目標</div>
+    <div class="content-block">
+        <div class="sub-block-title">科目概要</div>
+        <p>本講義は、生理指標計測、DX、組織・マネジメントなど、人間工学に関わる多様な分野を扱うオムニバス形式の講義である。各分野の専門家や研究者による講義に加え、研究現場や社会実装の現場へバーチャル視察し、AIエージェントを活用したグループワークを実施する。これらを通じて、現場で用いられている人と技術のインタラクションや、人間活動における課題を理解し、人と技術が共生するインタフェースやマネジメント手法を自ら構想・評価する実践力と創造力を養う。未来の社会システムを人間中心に設計できる「知のプロフェッショナル」としての基礎を身につけることを目指す。</p>
+        <p>現在の人間工学Ⅰ〜Ⅳの延長線上ではなく、2040年には確立しているであろう高度な技術やシステムと人間工学の関係について講義を行う。そのため、基礎的な人間工学の知識（古典的なものから現在行われていることなど）は既に理解していることが望ましい。</p>
+        
+        <div class="sub-block-title">目的・方法</div>
+        <p>先端技術そのものを学ぶことではなく、先端技術が導入された環境において、人間に生じる身体的、認認知、心理的、社会的な問題を発見し、改善案を設計できる能力を養う。講義形式はオムニバス形式を採用し、講義内容を事前に予習させた上で、実際の導入現場へのバーチャル空間での見学（疑似実地調査）や、バーチャル空間上での臨場感あるグループワーク・対話型の実践教育を行う。</p>
+
+        <div class="sub-block-title">到達目標</div>
+        <ol>
+            <li>人間の身体・認知・心理特性を測定・分析する方法を説明できること。</li>
+            <li>その知見を製品・サービス・組織のデザインに応用する提案ができること。</li>
+            <li>技術が人間の主体性や倫理、Well-beingに与える影響を多角的に議論できること。</li>
+        </ol>
+    </div>
+
+    <div class="section-title">能動的学修形式</div>
+    <div class="content-block">
+        <ul>
+            <li>バーチャル・フィールドワーク（疑似実地調査）</li>
+            <li>実習・実験・体験評価</li>
+            <li>グループワーク・ディスカッション</li>
+            <li>反転授業（事前学習動画による予習と確認）</li>
+            <li>PBL（問題解決型学習）</li>
+        </ul>
+    </div>
+
+    <div class="section-title">準備学修（予習・復習等）</div>
+    <div class="content-block">
+        <p><strong>予習：</strong>各回で指定された事例資料、基礎理論、または1時間程度の動画により事前学習を行い、利用者の定義や想定される人間工学上の課題、確認したい質問事項をまとめておくこと。</p>
+        <p><strong>復習：</strong>バーチャル視察で得られた観察データや、グループワークでの議論を整理し、「発見した問題」「判断根拠」「改善案」「新しく生じる二次的リスク」の4項目からなるタスク補完・完了レポートを作成すること（約2時間）。</p>
+    </div>
+
+    <div class="page-break"></div>
+
+    <div class="section-title">授業の計画</div>
+    <div class="content-block">
+        <table class="plan-table">
+            <thead>
+                <tr>
+                    <th class="plan-col-num">回</th>
+                    <th class="plan-col-title">テーマ・視察先</th>
+                    <th class="plan-col-content">バーチャル実習と課題内容</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="plan-col-num">第1回</td>
+                    <td>2040年の人間工学とは何か／未来都市</td>
+                    <td>自動化された駅、店舗、職場を歩き、人間が無理に技術へ適応している場面を発見する。「問題マップ」を作成する導入回。</td>
+                </tr>
+                <tr>
+                    <td class="plan-col-num">第2回</td>
+                    <td>人間特性の計測と評価／評価・計測現場</td>
+                    <td>姿勢、視線、筋活動、認知負荷、満足度の仮想データを分析する。計測の限界を区別し、人間特性の評価計画を作成する。</td>
+                </tr>
+                <tr>
+                    <td class="plan-col-num">第3回</td>
+                    <td>人間感覚の計測・拡張／福祉・居住施設の食堂</td>
+                    <td>電気刺激やデジタル技術が味覚・触覚・視覚等の知覚に与える影響を扱う。異なる感覚特性を持つ人向けのインタフェース設計。</td>
+                </tr>
+                <tr>
+                    <td class="plan-col-num">第4回</td>
+                    <td>ポストGUI時代の身体インタフェース／AR環境</td>
+                    <td>視線、音声、ジェスチャー、筋電を用いた操作。ウェアラブル端末の装着による身体負担、眼精疲労、認知負荷、学習しやすさを評価。</td>
+                </tr>
+                <tr>
+                    <td class="plan-col-num">第5回</td>
+                    <td>皮膚と衣服がセンサーになる社会／スマートウェア</td>
+                    <td>常時装着型のストレッチャブルデバイスやリハビリ環境の観察。装着感、計測精度、個人差、生体データ管理を考慮した設計。</td>
+                </tr>
+                <tr>
+                    <td class="plan-col-num">第6回</td>
+                    <td>ウェアラブルロボットと身体拡張／工場・物流現場</td>
+                    <td>上肢支援ロボット（X-ble Shoulder等）の装着作業を疑似体験。作業時間、局所疲労（筋電図・主観）、可動域、長期的依存を評価し適切な支援量を設計。</td>
+                </tr>
+                <tr>
+                    <td class="plan-col-num">第7回</td>
+                    <td>人間とロボットの協働／ケア施設・建設現場</td>
+                    <td>フィジカルAI・自律ロボットとの共有空間における作業。安全性・効率性・受容性（心理的安心や信頼）の観点から作業分担や判断根拠の提示方法を設計。</td>
+                </tr>
+                <tr>
+                    <td class="plan-col-num">第8回</td>
+                    <td>遠隔操作とバーチャル労働／災害対応・インフラ調査</td>
+                    <td>現地作業と遠隔操作の比較。安全性、移動負担、状況認識、孤立感、達成感を測定し、遠隔化がWell-beingに与える影響を分析。</td>
+                </tr>
+                <tr>
+                    <td class="plan-col-num">第9回</td>
+                    <td>デジタル人格の人間工学／遠隔窓口・大学・劇場</td>
+                    <td>本人に代わって人間関係構築のきっかけを作るデジタル人格との対話。「本人らしさ」「発言の責任」「組織構造への影響」の検討と規約作成。</td>
+                </tr>
+                <tr>
+                    <td class="plan-col-num">第10回</td>
+                    <td>AIエージェントと人間のグループワーク／プロジェクト組織</td>
+                    <td>学生と複数のAIエージェントで課題解決。会話ログから発言量、役割分担、依存、同調、発想の広がりを分析し、人間の役割を再設計。</td>
+                </tr>
+                <tr>
+                    <td class="plan-col-num">第11回</td>
+                    <td>健康経営からWell-being経営へ／2040年の企業</td>
+                    <td>労働人口減少や人的資本経営を背景とした組織評価。作業負担や職場環境が人の健康や満足度に与える影響の分析、組織人間工学へのアプローチ。</td>
+                </tr>
+                <tr>
+                    <td class="plan-col-num">第12回</td>
+                    <td>高齢者・障害者を含む包摂的設計／公共交通・医療</td>
+                    <td>多様な身体的・認知特性を持つアバターを用いたサービス利用体験。平均的利用者を前提とした設計の問題発見と代替案の提案。</td>
+                </tr>
+                <tr>
+                    <td class="plan-col-num">第13回</td>
+                    <td>人間拡張技術のガバナンス／市民審議会</td>
+                    <td>利用者、企業、行政など異なる立場のロールプレイ。常時モニタリングされることの心理的抵抗、プライバシー、主体性、同意、監視をめぐる倫理的判断。</td>
+                </tr>
+                <tr>
+                    <td class="plan-col-num">第14回</td>
+                    <td>未来社会の人間工学デザイン発表</td>
+                    <td>各チームが選んだ現場での人間工学的改善案（評価データ、AIとの役割分担、Well-beingへの効果、技術を導入しない選択肢の検討を含む）の発表と相互検証。</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="section-title">成績評価方法</div>
+    <div class="content-block">
+        <p>AIが高度化する時代においても、自ら現場を観察して課題を発見・設定し、議論して表現する力を養うため、以下の基準で評価を行う。</p>
+        <table class="sub-table">
+            <thead>
+                <tr>
+                    <th>評価対象項目</th>
+                    <th class="text-right" style="width: 30%;">割合</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>バーチャル視察記録・見学レポート</strong><br>（現場の観察結果、観察データに基づいた利用者の行動定義や問題の明確さ）</td>
+                    <td class="text-right"><strong>40％</strong></td>
+                </tr>
+                <tr>
+                    <td><strong>グループワーク・ディスカッションへの貢献</strong><br>（個人差や少数者への配慮、異なる立場の利害調整や合意形成への能動性）</td>
+                    <td class="text-right"><strong>30％</strong></td>
+                </tr>
+                <tr>
+                    <td><strong>最終成果物（最終提案書・レポート）</strong><br>（安全性、主体性、倫理、Well-being、生産性を統合した判断理由の説明能力）</td>
+                    <td class="text-right"><strong>30％</strong></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="section-title">AIエージェントの利用方針およびその他の注意事項</div>
+    <div class="content-block">
+        <p><strong>AI利用方針：</strong>AIエージェントはインタビューのシミュレーション、アイデアの批判的分析、議論プロセスの可視化等に使用してよい。ただし、提出物においては「使用したAI」「指示内容（プロンプト）」「採用・不採用の判断理由」の明確な記録を義務付ける。AIの生成物をそのまま採用せず、人間としての意思決定・判断理由を記述することが求められる。</p>
+        <p><strong>履修者へのコメント：</strong>本授業において重要なのは、最先端技術の知識そのものではなく、「便利になった一方で誰かが困っていないか」「効率化によって失われた人間の価値はないか」と問い続ける批判的・人間工学的な姿勢である。機械を使いやすくするだけでなく、人間がどのように働き、他者と関わり、幸福に生きるかという社会生態システムを設計する学問としての人間工学を体感してほしい。</p>
+    </div>
+
+</body>
+</html>
